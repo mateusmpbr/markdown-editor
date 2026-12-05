@@ -1,0 +1,14 @@
+{
+  "name": "markdown-editor",
+  "version": "1.0.0",
+  "description": "Editor Markdown local, sem dependências",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
